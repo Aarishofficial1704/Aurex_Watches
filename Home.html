@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUREX - Luxury Watches</title>
+    <link rel="stylesheet" href="Home.css">
+    <script src="Home.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="logo">
+             AUREX
+        </div>
+        <nav>
+            <a href="Home.html" class="active">Home</a>
+            <a href="Collection.html">Collection</a>
+            <a href="About.html">About</a>
+            <a href="Contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <p class="small-title">AUREX WATCHES</p>
+            <h1>TIMELESS<br>ELEGANCE</h1>
+            <p>
+                Discover premium watches designed
+                for those who value time and style.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="Collection.html" class="primary-btn">SHOP COLLECTION</a>
+                <a href="About.html" class="secondary-btn">OUR STORY</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="feature">
+            <span>⌚</span>
+            <div>
+                <h3>Premium Quality</h3>
+                <p>Crafted with high-quality materials.</p>
+            </div>
+        </div>
+
+        <div class="feature">
+            <span>🚚</span>
+            <div>
+                <h3>Fast Delivery</h3>
+                <p>Fast and secure delivery to your door.</p>
+            </div>
+        </div>
+
+        <div class="feature">
+            <span>🛡️</span>
+            <div>
+                <h3>Secure Shopping</h3>
+                <p> Safe and reliable shopping experience.</p>
+            </div>
+        </div>
+
+        <div class="feature">
+            <span>↩️</span>
+            <div>
+                <h3>Easy Returns</h3>
+                <p>Simple and hassle-free returns.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="collection-preview">
+        <div class="section-title">
+            <p>OUR COLLECTION</p>
+            <h2>
+                TIMELESS<br>
+                <span>COLLECTION</span>
+            </h2>
+
+            <p class="description">
+                Explore our carefully selected watches,
+                created to complement every occasion.
+            </p>
+        </div>
+
+        <div class="watch-grid">
+
+            <!-- Watch 1 -->
+            <div class="watch-card">
+                <div class="image-box">
+                    <span class="tag">
+                        BEST SELLER
+                    </span>
+                    <img
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfSYiXVf78sfcIbTj2hvckwDq_XR8gEDwtf1Oyu6sQQQ&s=10"
+                        alt="Classic Watch">
+                </div>
+                <div class="watch-info">
+                    <h3>Classic Black</h3>
+                    <p></p>
+                </div>
+            </div>
+
+            <!-- Watch 2 -->
+            <div class="watch-card">
+                <div class="image-box">
+                    <span class="tag">NEW</span>
+                    <img
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKZISMEnJsllGDPn3688Ec1B56SkmUnXlJa1GM5t-4xw&s=10"
+                        alt="Elegant Silver Watch">
+                </div>
+                <div class="watch-info">
+                    <h3>Elegant Silver</h3>
+                    <p></p>
+                </div>
+            </div>
+
+            <!-- Watch 3 -->
+            <div class="watch-card">
+                <div class="image-box">
+                    <span class="tag">PREMIUM</span>
+                    
+                    <img
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTARcVN27Fq9nyIPkbisIKD5iQRQwGbjCpLNP_5rBRjgUq5pCIcTFztEjP&s=10"
+                        alt="Brown Premium Watch">
+                </div>
+                <div class="watch-info">
+                    <h3> Premium</h3>
+                    <p></p>
+                </div>
+            </div>
+        </div>
+
+
+        <a href="Collection.html"
+           class="view-btn">
+            VIEW ALL WATCHES
+        </a>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="about-section">
+        <div class="about-image">
+            <img
+                src="Aurexlogo.2.1.jpeg"
+                alt="AUREX Luxury Watch">
+        </div>
+
+        <div class="about-content">
+            <p class="gold-title">
+                THE AUREX STORY
+            </p>
+            <h2>
+                MORE THAN<br>
+                JUST A WATCH
+            </h2>
+            <p>
+                At AUREX, we believe that a watch is more
+                than something that tells time. It is a
+                reflection of personality, confidence
+                and individuality.
+            </p>
+            <p>
+                Our watches combine modern design,
+                premium materials and timeless craftsmanship.
+            </p>
+            <a href="About.html">
+                DISCOVER OUR STORY →
+            </a>
+        </div>
+    </section>
+
+    <!-- ================= OFFER ================= -->
+    <section class="offer">
+        <div>
+            <p>
+                LIMITED TIME OFFER
+            </p>
+            <h2>
+                TIME TO<br>
+                UPGRADE
+            </h2>
+            <p>
+                Get 15% off on selected AUREX watches.
+            </p>
+            <button onclick="showOffer()">
+                GET OFFER
+            </button>
+        </div>
+    </section>
+
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+        <h2>STAY IN THE LOOP</h2>
+        <p>
+            Subscribe to receive updates about new
+            collections and special offers.
+        </p>
+        <div class="newsletter-form">
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email">
+            <button onclick="subscribe()">
+                SUBSCRIBE
+            </button>
+        </div>
+    </section>
+
+    <!--FOOTER -->
+    <footer>
+        <div class="footer-logo">
+             AUREX
+        </div>
+        <p>
+            Luxury watches. Timeless style.
+        </p>
+        <div class="footer-links">
+
+            <a href="index.html">Home</a>
+            <a href="Collection.html">Collection</a>
+            <a href="About.html">About</a>
+            <a href="Login.html">Login</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 AUREX Watch Store.
+            All Rights Reserved.
+        </p>
+    </footer>
+</body>
+</html>

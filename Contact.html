@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - AUREX</title>
+    <link rel="stylesheet" href="Contact.css">
+    <script src="Contact.js" defer></script>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <div class="logo">AUREX</div>
+        <nav>
+            <a href="Home.html">Home</a>
+            <a href="Collection.html">Collection</a>
+            <a href="About.html">About</a>
+            <a href="Contact.html" class="active">Contact</a>
+        </nav>
+    </header>
+
+
+    <!-- HERO -->
+    <section class="contact-hero">
+        <div>
+            <p>GET IN TOUCH</p>
+            <h1>Contact Us</h1>
+            <span>We'd love to hear from you.</span>
+        </div>
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section">
+
+        <!-- Contact Information -->
+
+        <div class="contact-info">
+            <p class="gold-title">CONTACT AUREX</p>
+            <h2>Let's Talk About<br>Your Time.</h2>
+
+            <p class="description">
+                Have a question about our watches,
+                orders or services? Our team is ready
+                to help you.
+            </p>
+
+            <div class="info-box">
+                <div class="icon">📍</div>
+                <div>
+                    <h3>Visit Us</h3>
+                    <p>
+                        AUREX Watch Store<br>
+                        Chennai, Tamil Nadu, India</p>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <div class="icon">📧</div>
+
+                <div>
+                    <h3>Email Us</h3>
+                    <p>support@aurex.com</p>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <div class="icon">📞</div>
+                <div>
+                    <h3>Call Us</h3>
+                    <p>+91 77087 28144</p>
+                </div>
+
+            </div>
+
+            <div class="social">
+                <h3>Follow Us</h3>
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+
+
+        <!-- Contact Form -->
+        <div class="contact-form">
+            <h2>Send Us a Message</h2>
+            <p>Fill in the form and we'll get back to you.</p>
+
+            <form onsubmit="sendMessage(event)">
+                <div class="input-group">
+                    <label>Full Name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter your name">
+                </div>
+
+                <div class="input-group">
+
+                    <label>Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email">
+
+                </div>
+                <div class="input-group">
+                    <label>Phone Number</label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="Enter your phone number">
+                </div>
+
+                <div class="input-group">
+                    <label>Subject</label>
+
+                    <select id="subject">
+                        <option value="">Select a subject</option>
+                        <option value="Order">Order Related</option>
+                        <option value="Product">Product Information</option>
+                        <option value="Return">Return / Exchange</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label>Message</label>
+                    <textarea
+                        id="message"
+                        rows="5"
+                        placeholder="Write your message..."></textarea>
+                </div>
+
+                <button type="submit">SEND MESSAGE</button>
+            </form>
+        </div>
+    </section>
+
+
+    <!-- BUSINESS HOURS -->
+
+    <section class="hours">
+        <h2>Our Store Hours</h2>
+        <div class="hours-container">
+
+            <div>
+                <h3>Monday - Friday</h3>
+                <p>9:00 AM - 8:00 PM</p>
+            </div>
+
+            <div>
+                <h3>Saturday</h3>
+                <p>10:00 AM - 7:00 PM</p>
+            </div>
+            <div>
+                <h3>Sunday</h3>
+                <p>10:00 AM - 5:00 PM</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-logo">AUREX</div>
+        <p>Luxury watches. Timeless style.</p>
+
+        <div class="footer-links">
+            <a href="Home.html">Home</a>
+            <a href="Collection.html">Collection</a>
+            <a href="About.html">About</a>
+            <a href="Contact.html">Contact</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 AUREX Watch Store.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+</body>
+</html>

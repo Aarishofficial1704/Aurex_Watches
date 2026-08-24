@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUREX - Collection</title>
+    <link rel="stylesheet" href="Collection.css">
+    <script src="Collection.js" defer></script> 
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <div class="logo">AUREX</div>
+        <nav>
+            <a href="Home.html">Home</a>
+            <a href="Collection.html" class="active">Collection</a>
+            <a href="About.html">About</a>
+            <a href="Contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Page Heading -->
+    <section class="heading">
+        <h1>Our Collection</h1>
+        <p>
+            Discover timeless watches designed for every occasion.
+        </p>
+    </section>
+
+    <!-- Search -->
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search watches..."
+            onkeyup="searchWatch()">
+    </div>
+
+    <!-- Filter Buttons -->
+    <div class="filters">
+        <button onclick="filterWatch('all')">All</button>
+
+        <button onclick="filterWatch('men')"> Men</button>
+
+        <button onclick="filterWatch('women')">Women</button>
+        
+        <button onclick="filterWatch('premium')">Premium</button>
+    </div>
+
+    <!-- Watch Collection -->
+    <section class="collection">
+        
+        <!-- Watch 1 -->
+        <div class="watch-card" data-category="men">
+            <img
+                src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQHU0DZH-7eJBUzbvme0Eg8S2EEq1umJeyZ2a2-9Xw9_ZxAIerwz8uxCXkzb9lZR4WFXu4raHM_x4n7stgZzG2cyH0rsZY4AEKofQm4Hvvfs-JkwrpUf332Bw&usqp=CAc"
+                alt="Classic Black Watch">
+            <div class="watch-info">
+                <h2>IWC</h2>
+                <p>Elegant black watch with a premium leather strap.</p>
+                <h3>₹5,39,900/-</h3>
+                <button onclick="buyWatch('Classic Black')">
+                    Buy Now
+                </button>
+            </div>
+        </div>
+
+        <!-- Watch 2 -->
+        <div class="watch-card" data-category="women">
+            <img
+src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTqpvolgRbcDOlYHHvwVuSzrzV8gKMPl_INIuznUxvsw&s=10" alt="Elegant Silver Watch">
+            <div class="watch-info">
+                <h2>Rolex</h2>
+                <p>Stylish silver watch designed for modern fashion.</p>
+                <h3>₹9,56,989/-</h3>
+                <button onclick="buyWatch('Elegant Silver')">
+                    Buy Now
+                </button>
+            </div>
+        </div>
+
+        <!-- Watch 3 -->
+        <div class="watch-card" data-category="premium">
+            <img
+                src="https://www.coveted.com/_next/image?url=https%3A%2F%2Fassets.coveted.com%2Fwatches%2Fimages%2Funmapped%2Fv1%2Fgenerated%2Ffinal_1729241371_46b9dd2b0ba8_ce579b8df075b1ecb59298c89f33e98c_omega_constellation_12350352008001_l.png&w=3840&q=60"
+                alt="Gold Premium Watch">
+
+            <div class="watch-info">
+                <h2>Omega</h2>
+                <p>Luxury gold finish with an elegant premium design.</p>
+                <h3>₹16,03,568/-</h3>
+                <button onclick="buyWatch('Gold Premium')">
+                    Buy Now
+                </button>
+            </div>
+        </div>
+
+        <!-- Watch 4 -->
+        <div class="watch-card" data-category="men">
+            <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcT-vfOf1Wlvi87dVnFwHIKPmjsZhvYYnG4yrvINDvSGue_V6JB_9U_3cGmBg9d9kaAIwZEgHCjZDNCmtggdXb_13ztyoqYX">
+
+            <div class="watch-info">
+                <h2>Patek Philippe</h2>
+                <p>Strong and stylish watch for an active lifestyle.</p>
+                <h3>₹3,27,2700/-</h3>
+                <button onclick="buyWatch">
+                    Buy Now
+                </button>
+            </div>
+        </div>
+
+        <!-- Watch 5 -->
+        <div class="watch-card" data-category="women">
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS94bSe4e0sZBim85gOGnpQVKZDgnj8JxfWWdB2vLWSKQ&s"
+                alt="Rose Gold Watch">
+
+            <div class="watch-info">
+                <h2>Zenith</h2>
+                <p>Beautiful rose-gold finish with a sophisticated look.</p>
+                <h3>₹3,50,899/-</h3>
+                <button onclick="buyWatch('Rose Gold')">
+                    Buy Now
+                </button>
+            </div>
+        </div>
+
+        <!-- Watch 6 -->
+        <div class="watch-card" data-category="premium">
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrC-X99sis8cwREMHnDir8ZfF5jLxy0i-q07TPvEHY6g&s=10"
+                alt="Luxury Chronograph">
+                
+            <div class="watch-info">
+                <h2>Hublot</h2>
+                <p>Premium chronograph built for luxury and performance.</p>
+                <h3>₹2,69,899</h3>
+                <button onclick="buyWatch('Luxury Chronograph')">
+                    Buy Now
+                </button>
+            </div>
+        </div>
+    </section>
+
+        <!-- Cards -->
+<a href="Brand's logo/"></a>
+<section class="brands">
+
+<div class="card">
+    <img src="Brand's logo/Rolex.webp">
+    <button>
+        <a href="https://www.rolex.com/en-in/watches/find-rolex/man">click</a>
+    </button>
+    <h3>Rolex</h3>
+</div>
+
+
+<div class="card">
+<img src="Brand's logo/IWC.webp"> 
+<button>
+    <a href="https://www.iwc.com/us-en/watches">click</a>
+</button>
+<h3>IWC</h3>
+</div>
+
+<div class="card">
+<img src="Brand's logo/Hublot.webp">
+<button>
+    <a href="https://www.google.com/aclk?sa=L&pf=1&ai=DChsSEwjyp-qDnqqWAxWXk2YCHcgZDu8YACICCAEQABoCc20&co=1&ase=2&gclid=CjwKCAjwhZDUBhBGEiwAbi5bjl1E6MzF58ljzTu0E5Fjis4EPjXulCWJWr2GaFxhNn-Y3rOH7M4oQxoC4dwQAvD_BwE&cid=CAASuwHkaFv0PlzMe9vdwTj9uwpb8eM5fjzPSv_HpwTh3aN4R5KjKMbPylGoOUmrz4tzMm0BYioOukMjuMeeWl4K7nFvKI47_0IewQtKJ4j29DhT3Ov92i_EuQmx5krab4b-wGbdnKcBYpYd3KmI7FnCHBzWqPTGuVmZWz3mUXaEv1v6EfHuDk186a0rJ6T6Trf213VXknPWRJAohufRnK8z9zwKGN6puHCssb-qXR3dO86aRLkSxWJhUvxoExI_&cce=2&category=acrcp_v1_32&sig=AOD64_1JktcAkkBBW90qK51jDltE8fjfjA&q&nis=4&adurl=https://www.hublot.com/en-int/automatic-watches?gad_source%3D1%26gad_campaignid%3D421505815%26gbraid%3D0AAAAAD9sFwHKR1nu1Q8-eJW8kY7ldwohF%26gclid%3DCjwKCAjwhZDUBhBGEiwAbi5bjl1E6MzF58ljzTu0E5Fjis4EPjXulCWJWr2GaFxhNn-Y3rOH7M4oQxoC4dwQAvD_BwE&ved=2ahUKEwjP4NyDnqqWAxWtbWwGHUeRNoIQ0Qx6BAgXEAE">click</a>
+</button>
+<h3>Hublot</h3>
+</div>
+
+<div class="card">
+<img src="Brand's logo/TAG Heuer.webp">
+<button>
+    <a href="https://www.tagheuer.com/in/en/">click</a>
+</button>
+<h3>TAG Heuer</h3>
+</div>
+
+<div class="card">
+<img src="Brand's logo/Zenith.webp">
+<button>
+    <a href="https://www.zenith-watches.com/int">click</a>
+</button>
+<h3>Zenith</h3>
+</div>
+
+<div class="card">
+<img src="Brand's logo/Omega.webp">
+<button>
+    <a href="https://www.omegawatches.com/">click</a>
+</button>
+<h3>Omega</h3>
+</div>
+
+<div class="card">
+<img src="Brand's logo/Breitling.webp">
+<button>
+    <a href="https://www.breitling.com/?srsltid=AfmBOopfKQBxBv5RkZF7g55i1yQIK_uFtj09jtVvJJMX318Y2PuPykOj">click</a>
+</button>
+<h3>Breitling</h3>
+</div>
+
+<div class="card">
+<img src="Brand's logo/Panerai.webp">
+<button>
+    <a href="https://www.panerai.com/">click</a>
+</button>
+<h3>Panerai</h3>
+</div>
+
+<div class="card">
+<img src="Brand's logo/Cartier.webp">
+<button>
+    <a href="https://www.cartier.com/en-in/shop-online.html">click</a>
+</button>
+<h3>Cartier</h3>
+</div>
+
+<div class="card">
+<img src="Brand's logo/Patek Philippe.webp">
+<button>
+    <a href="https://www.patek.com/en">click</a>
+</button>
+<h3>Patek Philippe</h3>
+</div>
+</section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>AUREX</h2>
+        <p>
+            Luxury watches. Timeless style.
+        </p>
+        <p>
+            © 2026 AUREX Watch Store
+        </p>
+    </footer>
+    
+</body>
+</html>

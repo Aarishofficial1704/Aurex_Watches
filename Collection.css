@@ -1,0 +1,299 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+    color: #111;
+}
+
+
+/* Navbar */
+header {
+    height: 75px;
+    background: #111;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 60px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav .active {
+    color: #d4af37;
+}
+
+
+/* Heading */
+.heading {
+    text-align: center;
+    padding: 70px 20px 30px;
+}
+
+.heading h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.heading p {
+    color: #777;
+    font-size: 18px;
+}
+
+
+/* Search */
+.search-box {
+    text-align: center;
+    margin: 20px;
+}
+
+.search-box input {
+    width: 350px;
+    max-width: 90%;
+    padding: 14px 20px;
+    border: 1px solid #ccc;
+    border-radius: 30px;
+    outline: none;
+    font-size: 16px;
+}
+
+
+/* Filters */
+.filters {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.filters button {
+    border: none;
+    background: #111;
+    color: white;
+    padding: 11px 25px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filters button:hover {
+    background: #d4af37;
+    color: #111;
+}
+
+
+/* Collection */
+.collection {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns:
+        repeat(3, 1fr);
+    gap: 30px;
+}
+
+
+/* Card */
+.brands{
+display:grid;
+grid-template-columns:repeat(5,1fr);
+gap:20px;
+padding:0 70px 50px;
+}
+
+.card{
+background:#111827;
+border-radius:8px;
+overflow:hidden;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.card h3{
+padding:15px;
+}
+
+.card-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background: whitesmoke;
+    width:230px;
+    padding:10px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+
+.card h3{
+    margin:15px 0;
+}
+
+.card p{
+    color:#555;
+    font-size:20px;
+    margin-bottom:15px;
+}
+
+
+/* Watch Card */
+
+.watch-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.12);
+    transition: 0.3s;
+}
+
+.watch-card:hover {
+    transform: translateY(-8px);
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.watch-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.watch-info {
+    padding: 22px;
+}
+
+.watch-info h2 {
+    margin-bottom: 10px;
+}
+
+.watch-info p {
+    color: #777;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.watch-info h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #b18a00;
+}
+
+.watch-info button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #111;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.watch-info button:hover {
+    background: #d4af37;
+    color: #111;
+}
+
+
+/* Footer */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 40px;
+    margin-top: 70px;
+}
+
+footer h2 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #aaa;
+    margin: 8px;
+}
+
+
+
+@media (max-width: 900px) {
+    .collection {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    header {
+        padding: 0 25px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+}
+
+
+@media (max-width: 600px) {
+    header {
+        height: auto;
+        padding: 20px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .heading h1 {
+        font-size: 35px;
+    }
+
+    .collection {
+        grid-template-columns: 1fr;
+    }
+}
